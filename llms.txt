@@ -1,0 +1,9 @@
+# /Orthodontics and Dental Care by Dr. Zaid Ali Shah/
+
+Canonical Origin: https://haseeb-demo.github.io/orthodontics-and-dental-care-by-dr-zaid-ali-shah
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/orthodontics-and-dental-care-by-dr-zaid-ali-shah/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/orthodontics-and-dental-care-by-dr-zaid-ali-shah/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/orthodontics-and-dental-care-by-dr-zaid-ali-shah/robots.txt): Crawler rules and permissions.
